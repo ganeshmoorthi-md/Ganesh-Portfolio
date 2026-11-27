@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh | Python Full-Stack Developer</title>
+    <meta name="description" content="Ganesh — Python Full-Stack Developer & Plant Biology graduate. Portfolio showcasing web development projects built with React, Django, and modern web technologies.">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>G<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="./Ganesh.Resume.pdf" target="_blank" class="nav-cta">
+                <i class="fa-solid fa-file-arrow-down"></i> Resume
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow--1"></div>
+        <div class="hero-glow hero-glow--2"></div>
+
+        <div class="hero-content">
+            <p class="hero-greeting">
+                <span class="greeting-line"></span>
+                Hello, I'm
+            </p>
+
+            <h1 class="hero-name">
+                Ganesh<span class="accent-dot">.</span>
+            </h1>
+
+            <h2 class="hero-title">
+                <span class="title-highlight">Python Full-Stack Developer</span>
+                <span class="title-divider">&</span>
+                <span class="title-sub">Plant Biology Graduate</span>
+            </h2>
+
+            <p class="hero-description">
+                I build modern web applications using React, Django, and Python —
+                combining a passion for clean code with a unique background in
+                Plant Biology &amp; Biotechnology.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fa-solid fa-code"></i> View My Projects
+                </a>
+                <a href="./Ganesh.Resume.pdf" target="_blank" class="btn btn-outline">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+            </div>
+
+            <div class="hero-social">
+                <a href="https://www.linkedin.com/in/ganesh-m-034096382" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:ganeshmoorthi049@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-image-wrapper">
+                <img src="./my photo.jpg" alt="Ganesh — Python Full-Stack Developer" width="320" height="320" loading="eager">
+                <div class="hero-image-ring"></div>
+                <div class="hero-image-ring hero-image-ring--2"></div>
+            </div>
+            <div class="hero-code-badge">
+                <code>&lt;code&gt; + 🧬 biology&lt;/code&gt;</code>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">01.</span> About Me
+            </div>
+            <h2 class="section-heading">Who I Am</h2>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm Ganesh — an aspiring <strong>Python Full-Stack Developer</strong> with a
+                        B.Sc. in Plant Biology &amp; Biotechnology. I'm passionate about building
+                        responsive, well-crafted web applications that solve real problems.
+                    </p>
+                    <p>
+                        My technical toolkit includes <strong>React</strong> on the frontend and
+                        <strong>Django</strong> on the backend, backed by solid fundamentals in
+                        HTML, CSS, JavaScript, Python, and SQL. I enjoy turning ideas into
+                        functional, clean-code products.
+                    </p>
+                    <p>
+                        What makes me different: my background in <strong>Plant Biology</strong>
+                        gives me a unique perspective on problem-solving. I'm especially
+                        interested in the intersection of <strong>Bioinformatics</strong> and
+                        <strong>Computational Biology</strong> — where code meets science.
+                    </p>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div>
+                            <h4>Full-Stack Development</h4>
+                            <p>React + Django applications from concept to deployment</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-dna"></i>
+                        </div>
+                        <div>
+                            <h4>Biology × Technology</h4>
+                            <p>Bridging bioinformatics with modern web technologies</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <div>
+                            <h4>Eager Learner</h4>
+                            <p>Continuously growing skills through hands-on projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section section--alt">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">02.</span> Skills
+            </div>
+            <h2 class="section-heading">Tech Stack</h2>
+            <p class="section-subtitle">Technologies I work with to build modern web applications.</p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card" data-skill="html">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                    <span class="skill-tag">Markup</span>
+                </div>
+
+                <div class="skill-card" data-skill="css">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                    <span class="skill-tag">Styling</span>
+                </div>
+
+                <div class="skill-card" data-skill="js">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <span class="skill-tag">Frontend</span>
+                </div>
+
+                <div class="skill-card" data-skill="python">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <span class="skill-tag">Backend</span>
+                </div>
+
+                <div class="skill-card" data-skill="django">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3>Django</h3>
+                    <span class="skill-tag">Framework</span>
+                </div>
+
+                <div class="skill-card" data-skill="react">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <span class="skill-tag">Library</span>
+                </div>
+
+                <div class="skill-card" data-skill="sql">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>SQL</h3>
+                    <span class="skill-tag">Database</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">03.</span> Projects
+            </div>
+            <h2 class="section-heading">Featured Work</h2>
+            <p class="section-subtitle">A full-stack application I built to apply my skills in real-world problem-solving.</p>
+
+            <div class="featured-project">
+                <div class="project-showcase">
+                    <div class="project-image-container">
+                        <img
+                            src="./DNA_Sequence_Analyzer_Full.png"
+                            alt="DNA Sequence Analyzer — Full application screenshot showing Sequence Workbench and Analysis Metrics"
+                            class="project-screenshot"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+                <div class="project-details">
+                    <span class="project-type">Featured Project</span>
+                    <h3 class="project-name">DNA Sequence Analyzer</h3>
+                    <div class="project-description-card">
+                        <p>
+                            A full-stack web application that analyzes DNA sequences, built with
+                            <strong>React</strong> on the frontend and <strong>Django</strong> on the backend.
+                            This project combines my programming skills with my biology background to
+                            create a practical tool for sequence analysis.
+                        </p>
+                    </div>
+
+                    <div class="project-features">
+                        <h4><i class="fa-solid fa-list-check"></i> Key Features</h4>
+                        <ul>
+                            <li>DNA sequence input and validation</li>
+                            <li>Sequence analysis and computation</li>
+                            <li>Interactive React-based user interface</li>
+                            <li>Django REST API backend</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-tech">
+                        <span class="tech-pill">React</span>
+                        <span class="tech-pill">Django</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">JavaScript</span>
+                        <span class="tech-pill">SQL</span>
+                        <span class="tech-pill">REST API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section section--alt">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">04.</span> Education
+            </div>
+            <h2 class="section-heading">Academic Background</h2>
+
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Bachelor of Science (B.Sc.)</h3>
+                            <span class="timeline-period">
+                                <i class="fa-regular fa-calendar"></i> 2023 — 2026
+                            </span>
+                        </div>
+                        <h4 class="timeline-major">Plant Biology &amp; Biotechnology</h4>
+                        <p class="timeline-institution">
+                            <i class="fa-solid fa-building-columns"></i>
+                            Ramakrishna Mission Vivekananda Arts and Science College
+                        </p>
+                        <p class="timeline-description">
+                            Studied Plant Biology while independently developing strong technical
+                            skills in programming, web development, and database management.
+                            Developed a keen interest in Bioinformatics and Computational Biology.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">05.</span> Contact
+            </div>
+            <h2 class="section-heading">Let's Connect</h2>
+            <p class="section-subtitle">
+                I'm currently open to opportunities. Whether you have a question, a project idea,
+                or just want to say hello — feel free to reach out.
+            </p>
+
+            <div class="contact-grid">
+                <a href="mailto:ganeshmoorthi049@gmail.com" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h4>Email</h4>
+                    <p>ganeshmoorthi049@gmail.com</p>
+                </a>
+
+                <a href="https://www.linkedin.com/in/ganesh-m-034096382" target="_blank" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <h4>LinkedIn</h4>
+                    <p>Connect with me</p>
+                </a>
+
+                <a href="tel:6380426812" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h4>Phone</h4>
+                    <p>6380426812</p>
+                </a>
+            </div>
+
+            <div class="contact-cta">
+                <a href="mailto:ganeshmoorthi049@gmail.com" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-paper-plane"></i> Send Me a Message
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">
+                <span class="logo-bracket">&lt;</span>G<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+            </a>
+
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/ganesh-m-034096382" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:ganeshmoorthi049@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+            <p class="footer-text">
+                Designed &amp; Built by Ganesh &mdash; &copy; 2026
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- ================= SCROLL TO TOP ================= -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- JavaScript -->
+    <script src="portfolio.js"></script>
+</body>
+</html>
